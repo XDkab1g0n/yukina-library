@@ -9,3 +9,7 @@
 - [taste.md](taste.md)：長期讀者品味與雷點（僅收錄真實讀者回饋）
 - [stories/README.md](stories/README.md)：全部 34 篇定稿正文與索引總目
 - [examples/README.md](examples/README.md)：精煉範文導覽（完整標竿與 12 則按氣質直達單段）
+- [voices/README.md](voices/README.md)：非正典角色語體卡（原聲台詞、句法指紋、感官濾鏡與忌口）
+- [contrasts/README.md](contrasts/README.md)：Before → After 品味對照卡（修訂時按需參照）
+- [storylets/seeds.md](storylets/seeds.md)：張力種子與 Oulipo 形式制約卡（`harness.py library spark`）
+- [echoes.md](echoes.md)：非正典街頭餘波簿（提供跨篇背景實感閒筆）
